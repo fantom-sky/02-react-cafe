@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import css from './App.module.css';
 import CafeInfo from '../CafeInfo/CafeInfo';
+import VoteOptions from '../VoteOptions/VoteOptions';
+import VoteStats from '../VoteStats/VoteStats';
+import Notification from '../Notification/Notification';
 // import Votes from '../types/votes.ts';
 
 export type VoteType = 'good' | 'neutral' | 'bad';
@@ -29,6 +32,9 @@ function App() {
   return (
     <div className={css.app}>
       <CafeInfo />
+      <VoteOptions />
+      <VoteStats />
+      <Notification />
     </div>
   )
 }
